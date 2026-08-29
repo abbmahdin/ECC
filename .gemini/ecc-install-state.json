@@ -1,0 +1,156 @@
+{
+  "schemaVersion": "ecc.install.v1",
+  "installedAt": "2026-08-23T18:02:56.996Z",
+  "target": {
+    "id": "gemini-project",
+    "target": "gemini",
+    "kind": "project",
+    "root": "/home/redou/ECC/.gemini",
+    "installStatePath": "/home/redou/ECC/.gemini/ecc-install-state.json"
+  },
+  "request": {
+    "profile": "full",
+    "modules": [],
+    "includeComponents": [],
+    "excludeComponents": [],
+    "legacyLanguages": [],
+    "legacyMode": false
+  },
+  "resolution": {
+    "selectedModules": [
+      "platform-configs",
+      "skill-unified-memory",
+      "ito-compute"
+    ],
+    "skippedModules": [
+      "rules-core",
+      "agents-core",
+      "commands-core",
+      "hooks-runtime",
+      "framework-language",
+      "database",
+      "workflow-quality",
+      "optimization-workflows",
+      "security",
+      "research-apis",
+      "business-content",
+      "operator-workflows",
+      "prediction-market-skills",
+      "social-distribution",
+      "media-generation",
+      "orchestration",
+      "swift-apple",
+      "agentic-patterns",
+      "devops-infra",
+      "machine-learning",
+      "supply-chain-domain",
+      "document-processing"
+    ]
+  },
+  "source": {
+    "repoVersion": "2.2.0",
+    "repoCommit": "59a99d669f5466d99d5be8b6fce8c5f2677766d0",
+    "manifestVersion": 1
+  },
+  "operations": [
+    {
+      "kind": "copy-file",
+      "moduleId": "platform-configs",
+      "sourcePath": "/home/redou/ECC/.gemini/GEMINI.md",
+      "sourceRelativePath": ".gemini/GEMINI.md",
+      "destinationPath": "/home/redou/ECC/.gemini/GEMINI.md",
+      "strategy": "sync-root-children",
+      "ownership": "managed",
+      "scaffoldOnly": false,
+      "contentSha256": "9a1eccc4ffb8985fe748c0318224bdfa70f75e4242be1cf9da3e612b954d55b7"
+    },
+    {
+      "kind": "copy-file",
+      "moduleId": "platform-configs",
+      "sourcePath": "/home/redou/ECC/mcp-configs/mcp-servers.json",
+      "sourceRelativePath": "mcp-configs/mcp-servers.json",
+      "destinationPath": "/home/redou/ECC/.gemini/mcp-configs/mcp-servers.json",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": false,
+      "contentSha256": "a4426254c55a5352db2672bc86a87f10b0029f5e4ae1b74817841e87d9ab1e57"
+    },
+    {
+      "kind": "copy-file",
+      "moduleId": "platform-configs",
+      "sourcePath": "/home/redou/ECC/scripts/auto-update.js",
+      "sourceRelativePath": "scripts/auto-update.js",
+      "destinationPath": "/home/redou/ECC/.gemini/scripts/auto-update.js",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": false,
+      "contentSha256": "60394dd36e2f603b467f221304cf7f52fd9df5bf8e1b0c24a77e839126260967"
+    },
+    {
+      "kind": "copy-file",
+      "moduleId": "platform-configs",
+      "sourcePath": "/home/redou/ECC/scripts/setup-package-manager.js",
+      "sourceRelativePath": "scripts/setup-package-manager.js",
+      "destinationPath": "/home/redou/ECC/.gemini/scripts/setup-package-manager.js",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": false,
+      "contentSha256": "499f38ef03b3f7f9896ad97229b8213df215544bb3c6bd6343e3889f023f6bda"
+    },
+    {
+      "kind": "copy-file",
+      "moduleId": "skill-unified-memory",
+      "sourcePath": "/home/redou/ECC/skills/unified-memory/SKILL.md",
+      "sourceRelativePath": "skills/unified-memory/SKILL.md",
+      "destinationPath": "/home/redou/ECC/.gemini/skills/unified-memory/SKILL.md",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": false,
+      "contentSha256": "a6eb9a96b92dfd4a700bceff15195ca1fd4b7fad2944bb014c08812d1a0dc8b0"
+    },
+    {
+      "kind": "copy-file",
+      "moduleId": "ito-compute",
+      "sourcePath": "/home/redou/ECC/skills/ito-compute/SKILL.md",
+      "sourceRelativePath": "skills/ito-compute/SKILL.md",
+      "destinationPath": "/home/redou/ECC/.gemini/skills/ito-compute/SKILL.md",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": false,
+      "contentSha256": "2c3570b5beeec45b3eb5efd4e862363af74de3bf18ee5827fd6d3d47abd0bf92"
+    },
+    {
+      "kind": "copy-file",
+      "moduleId": "ito-compute",
+      "sourcePath": "/home/redou/ECC/skills/ito-compute/agents/openai.yaml",
+      "sourceRelativePath": "skills/ito-compute/agents/openai.yaml",
+      "destinationPath": "/home/redou/ECC/.gemini/skills/ito-compute/agents/openai.yaml",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": false,
+      "contentSha256": "5fad7adc3eebd08156b6109b5beef8f949b5017e69aa2814b5bd576082c2a939"
+    },
+    {
+      "kind": "copy-file",
+      "moduleId": "ito-compute",
+      "sourcePath": "/home/redou/ECC/skills/ito-inference/SKILL.md",
+      "sourceRelativePath": "skills/ito-inference/SKILL.md",
+      "destinationPath": "/home/redou/ECC/.gemini/skills/ito-inference/SKILL.md",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": false,
+      "contentSha256": "60d2094ff4e8eb43f4599eaf806331231525a7a6cc5fee609f1764a0f848cc7b"
+    },
+    {
+      "kind": "copy-file",
+      "moduleId": "ito-compute",
+      "sourcePath": "/home/redou/ECC/skills/ito-training/SKILL.md",
+      "sourceRelativePath": "skills/ito-training/SKILL.md",
+      "destinationPath": "/home/redou/ECC/.gemini/skills/ito-training/SKILL.md",
+      "strategy": "preserve-relative-path",
+      "ownership": "managed",
+      "scaffoldOnly": false,
+      "contentSha256": "3269af9296f3ec2a53a5a40acec07662cc8c593cfb06561cc457fb5924aef850"
+    }
+  ]
+}
